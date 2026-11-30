@@ -19,4 +19,5 @@ World Bank. (2026b). The Worldwide Governance Indicators: Methodology
 for measuring governance using perception data. Retrieved November
 28, 2026, from https://www.worldbank.org/en/publication/worldwide-governance-indicators
 
-The datasets as presented in this repository have been trimmed to fit exactly to what we wanted to gather from them. Only these datasets are compatible with the R-code presented in the report.
+The datasets as presented in this repository have been trimmed to fit exactly to what we wanted to gather from them. 
+Only these trimmed versions of the datasets are compatible with the R-code presented in the report.
